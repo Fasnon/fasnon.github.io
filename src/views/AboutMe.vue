@@ -1,33 +1,23 @@
-<script setup lang="ts">
-// import { ref } from 'vue'
-
-// defineProps<{ msg: string }>()
-
-// const count = ref(0)
-</script>
-
 <template>
-  <div class="min-h-[calc(100vh-100px)] max-sm:min-h-[calc(100vh-56px)] flex flex-col pl-40 pr-16 ">
-    <div class="flex flex-row">
-      <div class="basis-3/5 pt-20">
-
-        <div class="font-bold text-6xl">Hi, I'm <span class="text-tame-green">Dave Tan</span></div>
-        <div class="pt-12  text-lg font-medium max-w-3xl">I am currently serving my national service as a Cyber Defence Operator in the Digital Intelligence Service, where I am gaining hands-on experience in the cybersecurity landscape. My training  has built upon my solid foundation in networking and basic  cybersecurity.<br /><br />In my free time, I pursue my passion for programming, often participating in Capture-the-Flag (CTF) competitions  to sharpen and test my technical skills.<br /><br />I am particularly drawn to solving complex problems—a skill that transcends domains, which has  guided me through my previous experiences.<br /><br />After completing my national service, I intend to pursue Computer Science in university</div>
-        <div class="pt-14">
-        <a href="/resume" target="_blank" rel="noopener noreferrer">
-          <button className="bg-tame-green text-neutral-50 pl-4 pr-10 py-2 text-xl flex items-center gap-3 font-semibold">
-            <img src="/arrow-right-fill.svg" alt="Arrow icon" className="h-12 w-12" />
+  <section class="min-h-[calc(100vh-100px)] max-sm:min-h-[calc(100vh-56px)] px-6 lg:pl-40 lg:pr-16">
+    <div class="flex flex-col-reverse lg:flex-row gap-10 lg:gap-16">
+      <div class="lg:basis-3/5 lg:pt-20">
+        <h1 class="font-bold text-4xl sm:text-5xl lg:text-6xl">Hi, I'm <span class="text-tame-green">Dave Tan</span></h1>
+        <div class="pt-8 lg:pt-12 text-base lg:text-lg font-medium max-w-3xl space-y-5 leading-relaxed">
+          <p>I'm a Research Engineer at Pragnition Labs, building agentic AI solutions across healthcare, financial services and education. I'm also studying Computer Science at the National University of Singapore.</p>
+          <p>My path has taken me through optimisation research, data automation and cyber threat intelligence. I enjoy turning complex problems into useful systems.</p>
+          <p>Outside work and university, I build software and take part in Capture-the-Flag competitions to keep learning.</p>
+        </div>
+        <div class="pt-10 lg:pt-14">
+          <a href="/resume" target="_blank" rel="noopener noreferrer" class="inline-flex items-center gap-3 bg-tame-green text-neutral-50 pl-4 pr-10 py-2 text-lg lg:text-xl font-semibold hover:bg-right-green transition-colors">
+            <img src="/arrow-right-fill.svg" alt="" class="h-10 w-10 lg:h-12 lg:w-12" />
             See my resume
-          </button>
-        </a>
-
-
+          </a>
         </div>
       </div>
-      <div class="min-w-40%" />
-      <div class="basis-2/5">
-        <img src="../../public/cover_photo.jpg">
+      <div class="lg:basis-2/5">
+        <img src="/cover_photo.jpg" alt="Dave Tan" class="w-full h-full max-h-[680px] object-cover" />
       </div>
     </div>
-  </div>
+  </section>
 </template>
