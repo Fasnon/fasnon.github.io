@@ -20,7 +20,7 @@
 
         <div class="pt-8 w-full">
             <a href="mailto:davetankx@gmail.com">
-                <button class="w-full bg-tame-green text-neutral-50 pl-4 py-2 text-lg flex items-center gap-3 ">
+                <button class="w-full bg-tame-green text-neutral-50 pl-4 py-2 text-lg flex items-center gap-3 hover:bg-right-green transition-colors">
                     <img src="../../public/email.svg" alt="Arrow icon" class="h-12 w-12 mr-4">
                     <p class="text-nowrap text-neutral-800 font-light">davetankx@gmail.com</p>
                 </button>
@@ -28,7 +28,7 @@
         </div>
         <div class="pt-8 w-full">
             <a href="https://www.linkedin.com/in/tan-kai-xun-dave/">
-                <button class="w-full bg-tame-green text-neutral-50 pl-4  py-2 text-lg flex items-center gap-3 ">
+                <button class="w-full bg-tame-green text-neutral-50 pl-4  py-2 text-lg flex items-center gap-3 hover:bg-right-green transition-colors">
                     <img src="../../public/LinkedIn-icon.svg" alt="Arrow icon" class="h-12 w-12 mr-4">
                     <p class="text-nowrap text-neutral-800 font-light">/in/tan-kai-xun-dave</p>
                 </button>
@@ -37,7 +37,7 @@
         </div>
         <div class="pt-8 w-full">
             <a href="https://github.com/Fasnon">
-                <button class=" w-full bg-tame-green text-neutral-50 pl-4 py-2 text-lg flex items-center gap-3 ">
+                <button class=" w-full bg-tame-green text-neutral-50 pl-4 py-2 text-lg flex items-center gap-3 hover:bg-right-green transition-colors">
                     <img src="../../public/github-mark.svg" alt="Arrow icon" class="h-12 w-12 mr-4">
                     <p class="text-nowrap text-neutral-800 font-light">github.com/Fasnon</p>
                 </button>

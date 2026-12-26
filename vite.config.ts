@@ -5,4 +5,12 @@ import vue from '@vitejs/plugin-vue'
 export default defineConfig({
   appType: 'mpa', 
   plugins: [vue()],
+  server: {
+    proxy: {
+      '/writeups.json': {
+        target: 'http://localhost:5174',
+        changeOrigin: true,
+      },
+    },
+  },
 })
